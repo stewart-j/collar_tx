@@ -1,0 +1,12 @@
+App(
+    appid="collar_tx",
+    name="Collar TX",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="collar_tx_app",
+    requires=["gui", "storage"],
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_icon="collar_tx_10px.png",
+    fap_version="5.0",
+    fap_description="433.92 MHz 2-FSK Collar TX/RX Cloner",
+)
