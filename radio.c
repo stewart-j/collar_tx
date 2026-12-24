@@ -92,12 +92,14 @@ bool collar_radio_select_internal(CollarRadio* radio) {
     disable_otg_if_owned(radio);
 
     const SubGhzDevice* dev = subghz_devices_get_by_name(SUBGHZ_DEV_INT_NAME);
-    if(dev && subghz_devices_begin(dev)) {
-        radio->device = dev;
-        radio->is_external = false;
-        return true;
-    }
-    return false;
+    if(!dev) return false;
+
+    // Internal CC1101 is already initialized by HAL; subghz_devices_begin()
+    // intentionally returns false for cc1101_int on Flipper firmware.
+    subghz_devices_begin(dev);
+    radio->device = dev;
+    radio->is_external = false;
+    return true;
 }
 
 bool collar_radio_select_external(CollarRadio* radio) {
