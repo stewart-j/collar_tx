@@ -1,3 +1,5 @@
+[![Compile on FlipperFAP](https://img.shields.io/badge/Compile%20on-FlipperFAP-FF6B00)](https://joelewis012.github.io/flipper-fap-actions/?repo=https://github.com/stewart-j/collar_tx)
+
 # Collar TX — Flipper Zero 433.92 MHz 2-FSK Transceiver & Cloner
 
 A modular Flipper Zero Sub-GHz application (`.fap`) for reverse-engineering, bench-testing, cloning, and transmitting the **433.92 MHz 2-FSK** protocol used by Shenzhen Smartpet `RS2-TX-H3` (`FCC ID: 2AYAF-RS2` / Bousnic RS2) receivers.
